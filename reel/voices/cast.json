@@ -3,7 +3,7 @@
   "ref": "patryk.wav",
   "seed": 7,
   "tempo": 1.12,
-  "desc": "Main hero, narrates in first person. Chosen by the user: variant A (reference = Kokoro am_puck, no pitch shift), ~105-115 Hz calm. Never change. Emotion strength chosen by the user: 'strong' (exaggeration 0.9, cfg 0.3), same voice (similarity 0.86-0.94), shout ~188 Hz; 1.2+ turns squeaky. Write emotional punctuation in the text (!, ..., CAPS on key words).",
+  "desc": "Main hero, narrates in first person. Chosen by the user: variant A (reference = Kokoro am_puck, no pitch shift), ~105-115 Hz calm. Never change. Emotion strength chosen by the user: 'strong' (exaggeration 0.9, cfg 0.3), same voice (similarity 0.86-0.94), shout ~188 Hz; 1.2+ turns squeaky. Write emotional punctuation in the text (!, ...). Never ALL-CAPS words: short ones get spelled out (MY -> 'M.Y.').",
   "emotions": {
    "happy": [
     0.9,
