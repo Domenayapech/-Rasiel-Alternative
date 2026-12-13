@@ -69,3 +69,11 @@
 - Stable Audio Open: stability.ai/news/introducing-stable-audio-open; TangoFlux: huggingface.co/declare-lab/TangoFlux
 - Хоррор-саунддизайн: native-instruments.com/blogs/blog/scary-sound-effects, splice.com/blog/horror-video-games-sound-design, theconversation.com (what-makes-a-film-score-frightening)
 - Библиотеки звуков: opengameart.org, bigsoundbank.com, commons.wikimedia.org
+
+## Баланс голоса и эффектов (`tools/mix.py`)
+Голос всегда главный. Эффекты выставляются по средней громкости, не по пику:
+- удары (дверь, замок, падение): на 10 дБ тише голоса;
+- обычные эффекты (цепи, скрип, аплодисменты): на 14 дБ тише;
+- фон (ветер, дождь, гул): на 24 дБ тише.
+
+Пока кто-то говорит, эффекты автоматически приглушаются ещё на 8 дБ. Удары лучше ставить в паузы, в конец фразы.
