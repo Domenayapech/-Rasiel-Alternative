@@ -1,0 +1,69 @@
+{
+ "patryk": {
+  "ref": "patryk.wav",
+  "seed": 7,
+  "tempo": 1.12,
+  "desc": "Main hero, narrates in first person. Young energetic male, ~150-165 Hz. Built from Kokoro am_fenrir .5 + am_echo .3 + am_santa .2, reference raised +4 semitones once (formants kept). Never change. Emotion strength capped (see 'emotions'): above exaggeration ~0.7 his pitch jumps to 240+ Hz.",
+  "emotions": {
+   "shout": [
+    0.6,
+    0.5
+   ],
+   "terror": [
+    0.65,
+    0.6
+   ],
+   "fear": [
+    0.6,
+    0.55
+   ],
+   "excited": [
+    0.65,
+    0.5
+   ],
+   "angry": [
+    0.62,
+    0.5
+   ],
+   "surprise": [
+    0.62,
+    0.5
+   ],
+   "happy": [
+    0.62,
+    0.5
+   ]
+  }
+ },
+ "mom": {
+  "ref": "mom.wav",
+  "seed": 11,
+  "tempo": 1.05,
+  "desc": "Warm mother. Kokoro af_heart .6 + af_sarah .4"
+ },
+ "girl": {
+  "ref": "girl.wav",
+  "seed": 13,
+  "tempo": 1.08,
+  "desc": "Friend / girl character. Kokoro af_nicole .6 + af_sky .4"
+ },
+ "old_man": {
+  "ref": "old_man.wav",
+  "seed": 17,
+  "tempo": 0.97,
+  "desc": "Old man, mentor, shopkeeper. Kokoro bm_lewis .7 + bm_george .3",
+  "ex_scale": 0.85
+ },
+ "villain": {
+  "ref": "villain.wav",
+  "seed": 19,
+  "tempo": 0.95,
+  "desc": "Villain / creature / something scary. Deep. Kokoro am_onyx .7 + bm_lewis .3"
+ },
+ "announcer": {
+  "ref": "announcer.wav",
+  "seed": 23,
+  "tempo": 1.05,
+  "desc": "Announcer, teacher, TV, crowd host. Kokoro am_michael"
+ }
+}

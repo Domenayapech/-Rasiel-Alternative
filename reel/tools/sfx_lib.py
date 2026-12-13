@@ -4,7 +4,7 @@
     x = load(p, sr=44100)             # mono float numpy array
 CLI: python tools/sfx_lib.py "chain rattle"   -> lists matches
      python tools/sfx_lib.py --catalog        -> writes sfx/CATALOG.md"""
-import json, os, subprocess, sys, tempfile
+import json, os, re, subprocess, sys, tempfile
 import numpy as np
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'sfx')
@@ -20,8 +20,10 @@ def search(query, category=None, max_seconds=None):
         if max_seconds and v['seconds'] > max_seconds: continue
         hay = f"{v['title']} {v['desc']} {v['ucs']} {v['category']} {v['query']}".lower()
         title = v['title'].lower()
-        score = sum(3 if w in title else 1 if w in hay else 0 for w in words)
-        if all(w in hay for w in words): score += 5
+        has = lambda w, t: re.search(r'\b' + re.escape(w) + r's?\b', t) is not None
+        score = sum(3 if has(w, title) else 1 if has(w, hay) else 0 for w in words)
+        if all(has(w, hay) for w in words): score += 5
+        if v['query'].lower() == query.lower(): score += 4
         if score: out.append((score, fn, v))
     return sorted(out, key=lambda x: -x[0])
 
