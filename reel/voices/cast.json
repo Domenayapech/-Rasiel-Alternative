@@ -3,35 +3,43 @@
   "ref": "patryk.wav",
   "seed": 7,
   "tempo": 1.12,
-  "desc": "Main hero, narrates in first person. Young energetic male, ~150-165 Hz. Built from Kokoro am_fenrir .5 + am_echo .3 + am_santa .2, reference raised +4 semitones once (formants kept). Never change. Emotion strength capped (see 'emotions'): above exaggeration ~0.7 his pitch jumps to 240+ Hz.",
+  "desc": "Main hero, narrates in first person. Chosen by the user: variant A (reference = Kokoro am_puck, no pitch shift), ~105-115 Hz calm. Never change. Emotion strength: 'medium' level (exaggeration 0.75, cfg 0.35) keeps the same voice (similarity 0.89-0.93) with audible emotion; 1.2+ turns squeaky. Write emotional punctuation in the text (!, ..., CAPS on key words).",
   "emotions": {
-   "shout": [
-    0.6,
-    0.5
-   ],
-   "terror": [
-    0.65,
-    0.6
-   ],
-   "fear": [
-    0.6,
-    0.55
+   "happy": [
+    0.75,
+    0.35
    ],
    "excited": [
-    0.65,
-    0.5
+    0.75,
+    0.35
+   ],
+   "fear": [
+    0.75,
+    0.35
+   ],
+   "terror": [
+    0.75,
+    0.35
+   ],
+   "shout": [
+    0.75,
+    0.35
    ],
    "angry": [
-    0.62,
-    0.5
+    0.75,
+    0.35
    ],
    "surprise": [
-    0.62,
-    0.5
+    0.75,
+    0.35
    ],
-   "happy": [
-    0.62,
-    0.5
+   "sad": [
+    0.75,
+    0.35
+   ],
+   "creepy": [
+    0.75,
+    0.35
    ]
   }
  },
