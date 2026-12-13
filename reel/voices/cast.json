@@ -3,43 +3,43 @@
   "ref": "patryk.wav",
   "seed": 7,
   "tempo": 1.12,
-  "desc": "Main hero, narrates in first person. Chosen by the user: variant A (reference = Kokoro am_puck, no pitch shift), ~105-115 Hz calm. Never change. Emotion strength: 'medium' level (exaggeration 0.75, cfg 0.35) keeps the same voice (similarity 0.89-0.93) with audible emotion; 1.2+ turns squeaky. Write emotional punctuation in the text (!, ..., CAPS on key words).",
+  "desc": "Main hero, narrates in first person. Chosen by the user: variant A (reference = Kokoro am_puck, no pitch shift), ~105-115 Hz calm. Never change. Emotion strength chosen by the user: 'strong' (exaggeration 0.9, cfg 0.3), same voice (similarity 0.86-0.94), shout ~188 Hz; 1.2+ turns squeaky. Write emotional punctuation in the text (!, ..., CAPS on key words).",
   "emotions": {
    "happy": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ],
    "excited": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ],
    "fear": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ],
    "terror": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ],
    "shout": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ],
    "angry": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ],
    "surprise": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ],
    "sad": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ],
    "creepy": [
-    0.75,
-    0.35
+    0.9,
+    0.3
    ]
   }
  },
