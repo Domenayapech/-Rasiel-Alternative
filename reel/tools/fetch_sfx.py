@@ -43,12 +43,15 @@ def get(url, tries=4):
 ITEM = re.compile(r"<h2[^>]*><a href='/([^']+)-s(\d+)\.html'>([^<]+)</a>.*?</h2>.*?<div>(.*?)<a href='/categories\.html'>UCS Category</a>: <a [^>]+>([^<]+)</a>\. Length: (\d+):(\d+)\.</div>", re.S)
 
 def main():
+    import sys
+    only = set(sys.argv[1].split(',')) if len(sys.argv) > 1 else None
     cat_path = os.path.join(OUT, 'catalog.json')
     catalog = json.load(open(cat_path)) if os.path.exists(cat_path) else {}
     seen = {v['id'] for v in catalog.values()}
     for cat, queries in CATS.items():
         os.makedirs(os.path.join(OUT, cat), exist_ok=True)
         for q in queries:
+            if only and q not in only: continue
             page = get('https://bigsoundbank.com/search?q=' + urllib.parse.quote(q))
             if not page: print('!! search failed', q); continue
             n = 0
@@ -63,11 +66,11 @@ def main():
                                    ucs=ucs, seconds=length, query=q, category=cat, license='CC0 1.0',
                                    source=f'https://bigsoundbank.com/{slug}-s{sid}.html')
                 seen.add(sid); n += 1
-                time.sleep(0.6)
+                time.sleep(2.5)
                 if n >= PER_QUERY: break
             print(f'{cat:18s} {q:18s} +{n}')
             json.dump(catalog, open(cat_path, 'w'), indent=1, ensure_ascii=False)
-            time.sleep(1)
+            time.sleep(8)
     print('total', len(catalog))
 
 if __name__ == '__main__':
