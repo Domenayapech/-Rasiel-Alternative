@@ -1,0 +1,200 @@
+{
+ "title": "The Reflection That Was Early",
+ "lines": [
+  {
+   "t": "In this world... your reflection is always one second late.",
+   "emo": "whisper",
+   "shot": "hook"
+  },
+  {
+   "t": "You wave. It waves... a moment after.",
+   "emo": "calm",
+   "shot": "town_wave"
+  },
+  {
+   "t": "Nobody minds. Everybody grew up with it.",
+   "emo": "calm",
+   "shot": "town_windows"
+  },
+  {
+   "t": "But Patrick's reflection... was different.",
+   "emo": "uneasy",
+   "shot": "patryk_intro"
+  },
+  {
+   "t": "It wasn't late.",
+   "emo": "uneasy",
+   "shot": "patryk_mirror_close"
+  },
+  {
+   "t": "It was early.",
+   "emo": "shock",
+   "shot": "mirror_early_smile"
+  },
+  {
+   "t": "At first, it was funny. His reflection smiled... and then Patrick smiled.",
+   "emo": "happy",
+   "shot": "bath_smile"
+  },
+  {
+   "t": "It reached for his toothbrush... and only then, Patrick reached too.",
+   "emo": "happy",
+   "shot": "bath_reach"
+  },
+  {
+   "t": "His mom just laughed. Just a glitch, sweetie. It happens.",
+   "emo": "happy",
+   "shot": "kitchen_mom"
+  },
+  {
+   "t": "But Patrick started watching. Every mirror. Every window. Every puddle.",
+   "emo": "uneasy",
+   "shot": "street_puddle"
+  },
+  {
+   "t": "And slowly... the reflection started watching him back.",
+   "emo": "fear",
+   "shot": "window_stare"
+  },
+  {
+   "t": "It stopped copying him. It just stood there. Staring. Smiling.",
+   "emo": "fear",
+   "shot": "window_smile"
+  },
+  {
+   "t": "In the school bus window, it waved goodbye... before Patrick even got on. And it never got off.",
+   "emo": "uneasy",
+   "shot": "bus_window"
+  },
+  {
+   "t": "Then, one night, the power went out. Across the whole town.",
+   "emo": "whisper",
+   "shot": "blackout"
+  },
+  {
+   "t": "Patrick stood in the hallway with a flashlight.",
+   "emo": "whisper",
+   "shot": "hall_flashlight"
+  },
+  {
+   "t": "Click. The beam shook in his hand. Every shadow looked like it was breathing.",
+   "emo": "fear",
+   "shot": "hall_shadows"
+  },
+  {
+   "t": "The big mirror at the end of the hall... was glowing.",
+   "emo": "fear",
+   "shot": "hall_mirror_glow"
+  },
+  {
+   "t": "His reflection was already there. Standing. Waiting.",
+   "emo": "fear",
+   "shot": "mirror_waiting"
+  },
+  {
+   "t": "It raised one finger to its lips. Shhh.",
+   "emo": "whisper",
+   "shot": "mirror_shh"
+  },
+  {
+   "t": "Then it wrote on the foggy glass. Don't. Turn. Around.",
+   "emo": "terror",
+   "shot": "mirror_write"
+  },
+  {
+   "t": "Patrick froze. His heart was pounding.",
+   "emo": "terror",
+   "shot": "patryk_freeze"
+  },
+  {
+   "t": "He wanted to scream. He wanted to run. But the reflection kept staring... right over his shoulder.",
+   "emo": "terror",
+   "shot": "over_shoulder"
+  },
+  {
+   "t": "Behind him... footsteps. Slow. Heavy. Getting closer.",
+   "emo": "whisper",
+   "shot": "hall_behind"
+  },
+  {
+   "t": "Knock. Knock. Knock.",
+   "emo": "whisper",
+   "shot": "door_knock"
+  },
+  {
+   "t": "The reflection shook its head. No. No. No.",
+   "emo": "terror",
+   "shot": "mirror_no"
+  },
+  {
+   "t": "The footsteps stopped. Right. Behind. Him.",
+   "emo": "whisper",
+   "shot": "hall_stop"
+  },
+  {
+   "t": "Patrick couldn't take it anymore. He spun around!",
+   "emo": "shock",
+   "shot": "spin"
+  },
+  {
+   "t": "Nothing. Just an empty hallway. Just the dark.",
+   "emo": "sad",
+   "shot": "empty_hall"
+  },
+  {
+   "t": "He laughed. A shaky, silly laugh. It's nothing. It's nothing.",
+   "emo": "relief",
+   "shot": "patryk_laugh"
+  },
+  {
+   "t": "He turned back to the mirror.",
+   "emo": "uneasy",
+   "shot": "turn_back"
+  },
+  {
+   "t": "The reflection... was gone.",
+   "emo": "whisper",
+   "shot": "mirror_empty"
+  },
+  {
+   "t": "The glass was empty. Only the words were still there. But now... they said something else.",
+   "emo": "sad",
+   "shot": "words_change"
+  },
+  {
+   "t": "Thank you... for letting me out.",
+   "emo": "whisper",
+   "shot": "thank_you"
+  },
+  {
+   "t": "The lights came back on.",
+   "emo": "calm",
+   "shot": "lights_on"
+  },
+  {
+   "t": "Everything looked normal. The clock ticked. The fridge hummed. Like nothing had happened.",
+   "emo": "calm",
+   "shot": "normal_house"
+  },
+  {
+   "t": "Mom called from the kitchen. Patrick, dinner!",
+   "emo": "happy",
+   "shot": "mom_call"
+  },
+  {
+   "t": "And Patrick smiled... one second... too early.",
+   "emo": "shock",
+   "shot": "fake_smile"
+  },
+  {
+   "t": "And deep inside the mirror, the real Patrick was banging on the glass. But nobody could hear him.",
+   "emo": "sad",
+   "shot": "trapped"
+  },
+  {
+   "t": "Hey... you. Go check your mirror right now. Is your reflection late... or early? Write it in the comments.",
+   "emo": "creepy",
+   "shot": "outro"
+  }
+ ]
+}
