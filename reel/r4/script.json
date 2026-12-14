@@ -1,0 +1,209 @@
+{
+ "title": "The Boy Who Wanted to Fly",
+ "lines": [
+  {
+   "who": "patryk",
+   "emo": "excited",
+   "shot": "hook",
+   "t": "In this town, on your twelfth birthday, you write your dream on a paper lantern... and let it fly."
+  },
+  {
+   "who": "patryk",
+   "emo": "happy",
+   "shot": "lanterns_rise",
+   "t": "If it reaches the stars, your dream comes true. Everybody knows that."
+  },
+  {
+   "who": "patryk",
+   "emo": "sad",
+   "shot": "lantern_fall",
+   "t": "But if it falls... your dream is gone. Forever."
+  },
+  {
+   "who": "patryk",
+   "emo": "calm",
+   "shot": "intro",
+   "t": "My name is Patryk. And my dream was the biggest one in town."
+  },
+  {
+   "who": "patryk",
+   "emo": "excited",
+   "shot": "intro_dream",
+   "t": "I wanted to fly! Not in a plane. Me! Up in the sky!"
+  },
+  {
+   "who": "girl",
+   "emo": "happy",
+   "shot": "friend_laugh",
+   "t": "Fly? Patryk, people can't fly! Write something normal!"
+  },
+  {
+   "who": "patryk",
+   "emo": "calm",
+   "shot": "write",
+   "t": "But on my birthday, I wrote it anyway. In big letters. Fly."
+  },
+  {
+   "who": "patryk",
+   "emo": "calm",
+   "shot": "crowd",
+   "t": "The whole town came to watch. My mom held my hand."
+  },
+  {
+   "who": "mom",
+   "emo": "happy",
+   "shot": "mom_talk",
+   "t": "Whatever happens, sweetie... I'm proud of you."
+  },
+  {
+   "who": "patryk",
+   "emo": "excited",
+   "shot": "release",
+   "t": "I let it go. It went up... and up... higher than the clock tower!"
+  },
+  {
+   "who": "patryk",
+   "emo": "fear",
+   "shot": "wind",
+   "t": "And then... the wind changed."
+  },
+  {
+   "who": "patryk",
+   "emo": "sad",
+   "shot": "falling",
+   "t": "My lantern shook. Its light went out. And it fell."
+  },
+  {
+   "who": "patryk",
+   "emo": "sad",
+   "shot": "falls_away",
+   "t": "Down, past the roofs... into the dark forest behind the town."
+  },
+  {
+   "who": "patryk",
+   "emo": "sad",
+   "shot": "silence",
+   "t": "Nobody said anything. Some people just looked away."
+  },
+  {
+   "who": "patryk",
+   "emo": "sad",
+   "shot": "bedroom",
+   "t": "That night, I couldn't sleep. A dream doesn't just disappear... right?"
+  },
+  {
+   "who": "patryk",
+   "emo": "calm",
+   "shot": "sneak",
+   "t": "So I took a flashlight... and went into the forest."
+  },
+  {
+   "who": "patryk",
+   "emo": "fear",
+   "shot": "forest",
+   "t": "It was cold and dark. Branches everywhere. And then I saw a light."
+  },
+  {
+   "who": "patryk",
+   "emo": "surprise",
+   "shot": "clearing",
+   "t": "Not one light. Thousands!"
+  },
+  {
+   "who": "patryk",
+   "emo": "calm",
+   "shot": "field",
+   "t": "A whole field of fallen lanterns. Every dream this town ever lost."
+  },
+  {
+   "who": "patryk",
+   "emo": "sad",
+   "shot": "read",
+   "t": "Be a singer. Build a castle. See the ocean. And there was mine. Fly."
+  },
+  {
+   "who": "old_man",
+   "emo": "calm",
+   "shot": "keeper",
+   "t": "They're not dead, boy. They're just waiting for someone stubborn enough."
+  },
+  {
+   "who": "patryk",
+   "emo": "calm",
+   "shot": "keeper2",
+   "t": "It was the old lantern keeper. He'd been collecting fallen dreams for fifty years."
+  },
+  {
+   "who": "old_man",
+   "emo": "creepy",
+   "shot": "keeper_talk",
+   "t": "One lantern can't lift a boy. But a thousand can."
+  },
+  {
+   "who": "patryk",
+   "emo": "excited",
+   "shot": "build",
+   "t": "So we built it. All day long. Lantern by lantern. String by string."
+  },
+  {
+   "who": "patryk",
+   "emo": "excited",
+   "shot": "light",
+   "t": "And when night came, we lit them all at once."
+  },
+  {
+   "who": "patryk",
+   "emo": "excited",
+   "shot": "lift",
+   "t": "The ground let go of me. I was flying! I was really flying!"
+  },
+  {
+   "who": "patryk",
+   "emo": "excited",
+   "shot": "over_town",
+   "t": "Over the forest, over the roofs, right over the square!"
+  },
+  {
+   "who": "patryk",
+   "emo": "happy",
+   "shot": "town_sees",
+   "t": "The whole town looked up. My mom was crying. My friend's mouth fell open."
+  },
+  {
+   "who": "patryk",
+   "emo": "calm",
+   "shot": "higher",
+   "t": "I flew higher than any lantern ever had. All the way up to the stars."
+  },
+  {
+   "who": "patryk",
+   "emo": "surprise",
+   "shot": "stars",
+   "t": "And there, I finally saw them up close."
+  },
+  {
+   "who": "patryk",
+   "emo": "fear",
+   "shot": "twist",
+   "t": "The stars weren't stars. They were lanterns. Old lanterns. Every dream that ever made it up here..."
+  },
+  {
+   "who": "patryk",
+   "emo": "sad",
+   "shot": "twist2",
+   "t": "still hanging in the sky. Waiting. Nobody ever came to make them come true."
+  },
+  {
+   "who": "patryk",
+   "emo": "calm",
+   "shot": "twist3",
+   "t": "The stars never made anyone's dream come true. Only the people who went after them did."
+  },
+  {
+   "who": "patryk",
+   "emo": "excited",
+   "shot": "cta",
+   "t": "So... what dream would you write on your lantern? Write it in the comments!"
+  }
+ ]
+}
