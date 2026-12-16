@@ -1,0 +1,77 @@
+{
+ "patryk": {
+  "ref": "patryk.wav",
+  "seed": 7,
+  "tempo": 1.12,
+  "desc": "Main hero, narrates in first person. Chosen by the user: variant A (reference = Kokoro am_puck, no pitch shift), ~105-115 Hz calm. Never change. Emotion strength chosen by the user: 'strong' (exaggeration 0.9, cfg 0.3), same voice (similarity 0.86-0.94), shout ~188 Hz; 1.2+ turns squeaky. Write emotional punctuation in the text (!, ...). Never ALL-CAPS words: short ones get spelled out (MY -> 'M.Y.').",
+  "emotions": {
+   "happy": [
+    0.9,
+    0.3
+   ],
+   "excited": [
+    0.9,
+    0.3
+   ],
+   "fear": [
+    0.9,
+    0.3
+   ],
+   "terror": [
+    0.9,
+    0.3
+   ],
+   "shout": [
+    0.9,
+    0.3
+   ],
+   "angry": [
+    0.9,
+    0.3
+   ],
+   "surprise": [
+    0.9,
+    0.3
+   ],
+   "sad": [
+    0.9,
+    0.3
+   ],
+   "creepy": [
+    0.9,
+    0.3
+   ]
+  }
+ },
+ "mom": {
+  "ref": "mom.wav",
+  "seed": 11,
+  "tempo": 1.05,
+  "desc": "Warm mother. Kokoro af_heart .6 + af_sarah .4"
+ },
+ "girl": {
+  "ref": "girl.wav",
+  "seed": 13,
+  "tempo": 1.08,
+  "desc": "Friend / girl character. Kokoro af_nicole .6 + af_sky .4"
+ },
+ "old_man": {
+  "ref": "old_man.wav",
+  "seed": 17,
+  "tempo": 0.97,
+  "desc": "Old man, mentor, shopkeeper. Kokoro bm_lewis .7 + bm_george .3",
+  "ex_scale": 0.85
+ },
+ "villain": {
+  "ref": "villain.wav",
+  "seed": 19,
+  "tempo": 0.95,
+  "desc": "Villain / creature / something scary. Deep. Kokoro am_onyx .7 + bm_lewis .3"
+ },
+ "announcer": {
+  "ref": "announcer.wav",
+  "seed": 23,
+  "tempo": 1.05,
+  "desc": "Announcer, teacher, TV, crowd host. Kokoro am_michael"
+ }
+}
